@@ -25,7 +25,7 @@ mvn package
 
 From a terminal, run the following:
 
-```
+```shell
 # Install brew
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
@@ -38,3 +38,19 @@ cd utsu
 mvn package
 
 # The dmg will be in target/jfx/native/
+```
+
+# Linux
+
+```shell
+# Install maven and git using your package manager
+
+# Clone utsu and compile
+git clone https://github.com/titinko/utsu.git
+cd utsu
+mvn package
+
+# An installable package can be found in target/jfx/native/
+# Alternatively, you can just unzip the zip file in target, and run with:
+java -jar utsu.jar
+```
