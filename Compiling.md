@@ -18,3 +18,21 @@ mvn package
 
 # The installer will be in target/jfx/native/
 ```
+
+# Mac OS
+
+From an admin shell, run the following:
+
+```
+# Install brew
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+# Install maven and git
+brew install maven git
+
+# Clone utsu and compile
+git clone https://github.com/titinko/utsu.git
+cd utsu
+mvn package
+
+# The dmg will be in target/jfx/native/
