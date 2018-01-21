@@ -1,8 +1,8 @@
 # Windows
 
-To compile for Windows (the easy way), do the following:
+## The easy way
 
-From a terminal, run:
+From an admin Command Prompt, run:
 ```shell
 # Install chocolatey
 @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
@@ -21,7 +21,9 @@ mvn package
 
 # Mac OS
 
-From an admin shell, run the following:
+## The easy way
+
+From a terminal, run the following:
 
 ```
 # Install brew
