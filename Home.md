@@ -1,1 +1,1 @@
-Welcome to the utsu wiki!
+Welcome to the UTSU wiki!
