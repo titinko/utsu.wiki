@@ -13,7 +13,7 @@
 lol nope, just go ahead and do it
 
 **What languages am I allowed to make translations for?**<br>
-I'll accept translations for any language that has an official [locale code](https://www.science.co.il/language/Locale-codes.php).
+I'll accept translations for any language that has an official [locale code](https://www.oracle.com/technetwork/java/javase/java8locales-2095355.html).
 
 **What if I want to translate to another variant of the same language?  (such as simplified vs. traditional Chinese)**<br>
 You can absolutely do that!  Just make sure your .properties file has the region code of the language as well as the language code.  For example, translations in Chinese (simplified) are in [messages_zh_CN.properties](https://github.com/titinko/utsu/blob/master/src/main/resources/messages/messages_zh_CN.properties) while translations in Chinese (traditional) are in [messages_zh_TW.properties](https://github.com/titinko/utsu/blob/master/src/main/resources/messages/messages_zh_TW.properties)
