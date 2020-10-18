@@ -1,7 +1,5 @@
 # Windows
 
-## The easy way
-
 From an admin Command Prompt, run:
 ```shell
 # Install chocolatey
@@ -9,19 +7,15 @@ From an admin Command Prompt, run:
 choco feature enable -n=allowGlobalConfirmation
 
 # Install Maven, Git, and Inno Installer
-choco install maven git InnoSetup
+choco install maven git
 
 # Clone utsu and compile
 git clone https://github.com/titinko/utsu.git
 cd utsu
-mvn package
-
-# The installer will be in target/jfx/native/
+mvn javafx:run
 ```
 
 # Mac OS
-
-## The easy way
 
 From a terminal, run the following:
 
@@ -35,9 +29,7 @@ brew install maven git
 # Clone utsu and compile
 git clone https://github.com/titinko/utsu.git
 cd utsu
-mvn package
-
-# The dmg will be in target/jfx/native/
+mvn javafx:run
 ```
 
 # Linux
@@ -48,9 +40,5 @@ mvn package
 # Clone utsu and compile
 git clone https://github.com/titinko/utsu.git
 cd utsu
-mvn package
-
-# An installable package can be found in target/jfx/native/
-# Alternatively, you can just unzip the zip file in target, and run with:
-java -jar utsu.jar
+mvn javafx:run
 ```
