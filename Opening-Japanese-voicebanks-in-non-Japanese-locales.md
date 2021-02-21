@@ -12,11 +12,9 @@ Download [the Unarchiver](https://theunarchiver.com/) and use it to extract the 
 
 # Linux
 
-First, we need the right software - [unar](https://theunarchiver.com/command-line)
-It extracts archives and converts the files.
+First, you need the right software: [unar](https://theunarchiver.com/command-line).  It extracts archives and converts the files.
 
-Once you have the software downloaded, open the terminal in the same directory as your unextracted voicebank is.
-In the terminal, use this command:
+Once you have the software downloaded, open the terminal in the same directory as your unextracted voicebank.  In the terminal, use this command:
 
 ```shell
 unar -e csShiftJIS <voicebank>
@@ -24,4 +22,4 @@ unar -e csShiftJIS <voicebank>
 # Example: unar -e csShiftJIS 欲音ルコ♂連続音Ver.1.03.zip
 ```
 
-Check the extracted folder, if you see no random characters, the conversion was successful and the bank can be opened in UTSU.
+Check the extracted folder.  If you see no random characters, the conversion was successful and the bank can be opened in UTSU.
